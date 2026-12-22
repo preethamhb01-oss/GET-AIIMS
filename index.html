@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get AIIMS — NEET Prep, Side-by-Side Whiteboard, Rank Predictor &amp; 2010–2026 Cutoff PDFs</title>
+  <meta name="description" content="Get AIIMS: Clean, zero-login NEET UG practice workspace with 2010–2026 Question Papers, side-by-side animated Whiteboard Tutor, trained Iron Man mentor, Voice Studio, 5-year Virtual Rank Predictor, and offline PDF archive.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#overview" class="brand" aria-label="Get AIIMS Home">
+        <span class="brand-reactor" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="28" height="28">
+            <circle cx="18" cy="18" r="15" fill="none" stroke="currentColor" stroke-width="2" opacity="0.45"/>
+            <polygon points="18,6 28.4,24 7.6,24" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="18" cy="18" r="5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Get AIIMS</strong>
+          <small>NEET HUD • 2010–2026</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#overview" class="nav-link active">Overview</a>
+        <a href="#workspace" class="nav-link" data-jump-layout="paper">Question Papers</a>
+        <a href="#workspace" class="nav-link" data-jump-layout="board">Whiteboard Tutor</a>
+        <a href="#predictor" class="nav-link">Rank Predictor</a>
+        <a href="#pdfs" class="nav-link">Cutoff PDFs (2010–2026)</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-voice-pill" id="openVoiceStudioBtn" type="button" aria-label="Open Voice Studio">
+          <span class="pulse-dot" id="voiceStatusDot"></span>
+          <span>Voice Studio</span>
+        </button>
+        <a class="dev-pill" href="https://know-me-as-preethamhb.netlify.app" target="_blank" rel="noopener noreferrer">
+          Preetham HB
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Overview with Locked Trained Iron Man Mentor -->
+    <section id="overview" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="chip chip-cyan">Zero Login • Guest Ready</span>
+            <span class="chip chip-gold">2010–2026 NEET Pyqs </span>
+          </div>
+
+          <h1 class="hero-title">
+            WORK HARD.<br>
+            <span class="gradient-text">Conquer AIIMS.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Practice verified NEET &amp; AIPMT question papers right beside a live animated Whiteboard Tutor.
+            Get instant step-by-step derivations, voice coaching, savage mentor roasts, a 5-year calibrated
+            Virtual Rank Predictor, and offline 2010–2026 cutoff PDFs—all in one uncluttered command deck. Our Aim Is just to Help NEET Aspirents .
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#workspace" class="btn btn-primary" id="heroStartBtn">Start Paper + Whiteboard</a>
+            <a href="#predictor" class="btn btn-secondary">Open Rank Predictor</a>
+            <a href="#pdfs" class="btn btn-ghost">Download 2010–2026 PDFs</a>
+          </div>
+
+          <div class="stats-strip" role="list" aria-label="Platform highlights">
+            <div class="stat-box" role="listitem">
+              <strong>20 Papers</strong>
+              <span>2010–2026 + 3 Mocks</span>
+            </div>
+            <div class="stat-box" role="listitem">
+              <strong>60 Core MCQs</strong>
+              <span>Verified + JSON Import</span>
+            </div>
+            <div class="stat-box" role="listitem">
+              <strong>21 AIIMS</strong>
+              <span>2025 vs 2026 MCC Data</span>
+            </div>
+            <div class="stat-box" role="listitem">
+              <strong>17 PDFs</strong>
+              <span>Offline Pure-JS PDF 1.4</span>
+            </div>
+          </div>
+
+          <div class="creator-inline">
+            <span>Built &amp; engineered by</span>
+            <a href="https://know-me-as-preethamhb.netlify.app" target="_blank" rel="noopener noreferrer" class="creator-link">Preetham HB</a>
+            <span class="sep">•</span>
+            <a href="https://know-me-as-preethamhb.netlify.app" target="_blank" rel="noopener noreferrer" class="creator-link subtle">Visit Developer's Portfolio &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Permanently Locked Trained Iron Man Mentor Card -->
+        <aside class="mentor-card" aria-label="Trained Iron Man Mentor">
+          <div class="mentor-card-head">
+            <div>
+              <span class="hud-label">MARK-NEET MENTOR • LOCKED UNIT</span>
+              <h2>Iron Man Tutor</h2>
+            </div>
+            <div class="persona-switch" role="group" aria-label="Mentor persona">
+              <button type="button" class="persona-btn active" data-persona="kanglish">Kanglish</button>
+              <button type="button" class="persona-btn" data-persona="stark">Stark</button>
+              <button type="button" class="persona-btn" data-persona="strict">Strict</button>
+            </div>
+          </div>
+
+          <div class="mentor-stage" id="mentorStage">
+            <div class="mentor-glow" aria-hidden="true"></div>
+            <!-- Fixed Built-In Inline SVG Iron Man Bust (Permanently Locked) -->
+            <svg id="ironManSvg" class="ironman-svg" viewBox="0 0 260 270" width="230" height="238" role="img" aria-label="Get AIIMS locked Iron Man mentor illustration">
+              <defs>
+                <linearGradient id="imRed" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#c81e2c"/>
+                  <stop offset="55%" stop-color="#8b111c"/>
+                  <stop offset="100%" stop-color="#4d0810"/>
+                </linearGradient>
+                <linearGradient id="imGold" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#ffe18d"/>
+                  <stop offset="50%" stop-color="#e3a92d"/>
+                  <stop offset="100%" stop-color="#9e6d12"/>
+                </linearGradient>
+                <radialGradient id="arcGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="35%" stop-color="#6ef2ff"/>
+                  <stop offset="75%" stop-color="#00b4d8"/>
+                  <stop offset="100%" stop-color="#00b4d8" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="cyanBlur" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="4" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+
+              <!-- Outer HUD Ring -->
+              <circle cx="130" cy="118" r="98" fill="none" stroke="#00e5ff" stroke-width="1" stroke-dasharray="6 8" opacity="0.28"/>
+              <circle cx="130" cy="118" r="88" fill="none" stroke="#f5b841" stroke-width="1" stroke-dasharray="14 10" opacity="0.2"/>
+
+              <!-- Shoulders / Armor Torso -->
+              <path d="M40 264 L54 202 Q88 178 130 176 Q172 178 206 202 L220 264 Z" fill="url(#imRed)" stroke="#ff7a7a" stroke-width="1.2" stroke-opacity="0.35"/>
+              <path d="M62 206 L96 196 L108 264 L50 264 Z" fill="url(#imGold)" opacity="0.25"/>
+              <path d="M198 206 L164 196 L152 264 L210 264 Z" fill="url(#imGold)" opacity="0.25"/>
+              <!-- Neck plates -->
+              <path d="M100 176 L108 156 L152 156 L160 176 Z" fill="#1e2433" stroke="#52607a" stroke-width="1"/>
+              <line x1="104" y1="166" x2="156" y2="166" stroke="#3c4961" stroke-width="2"/>
+
+              <!-- Arc Reactor -->
+              <circle cx="130" cy="222" r="28" fill="url(#arcGlow)" class="arc-core"/>
+              <polygon points="130,204 146,232 114,232" fill="#0d1320" stroke="#7df5ff" stroke-width="2.4" filter="url(#cyanBlur)"/>
+              <polygon points="130,210 140,228 120,228" fill="#8df7ff"/>
+
+              <!-- Helmet Shell -->
+              <path d="M74 102 C72 48 96 24 130 24 C164 24 188 48 186 102 L180 142 Q166 168 130 176 Q94 168 80 142 Z" fill="url(#imRed)" stroke="#f87171" stroke-width="1.2" stroke-opacity="0.45"/>
+              <!-- Side Ear Pods -->
+              <rect x="66" y="96" width="12" height="34" rx="5" fill="#701019" stroke="#e3a92d" stroke-width="1.2"/>
+              <rect x="182" y="96" width="12" height="34" rx="5" fill="#701019" stroke="#e3a92d" stroke-width="1.2"/>
+
+              <!-- Gold Faceplate -->
+              <path d="M90 66 L102 48 L116 62 L144 62 L158 48 L170 66 L168 118 L156 150 L144 160 L116 160 L104 150 L92 118 Z" fill="url(#imGold)" stroke="#fff3c4" stroke-width="1.1" stroke-opacity="0.55"/>
+              <!-- Forehead seam -->
+              <path d="M116 62 L120 76 L140 76 L144 62" fill="none" stroke="#6e4b08" stroke-width="1.6"/>
+              <!-- Cheek contours -->
+              <path d="M92 112 L110 120 L114 148" fill="none" stroke="#7c540b" stroke-width="1.5" opacity="0.65"/>
+              <path d="M168 112 L150 120 L146 148" fill="none" stroke="#7c540b" stroke-width="1.5" opacity="0.65"/>
+
+              <!-- Glowing Eyes -->
+              <polygon class="visor-eye" points="98,94 124,99 121,109 98,104" fill="#d9fbff" stroke="#00e5ff" stroke-width="1.4" filter="url(#cyanBlur)"/>
+              <polygon class="visor-eye" points="162,94 136,99 139,109 162,104" fill="#d9fbff" stroke="#00e5ff" stroke-width="1.4" filter="url(#cyanBlur)"/>
+
+              <!-- Mouth / Jaw slit -->
+              <path d="M110 140 L150 140 L146 147 L114 147 Z" fill="#4f3406"/>
+              <line x1="116" y1="143.5" x2="144" y2="143.5" stroke="#1a1204" stroke-width="1.8"/>
+
+              <!-- Animated Popping Sunglasses (shown during Roast mode) -->
+              <g class="roast-shades" aria-hidden="true">
+                <rect x="91" y="88" width="35" height="22" rx="4" fill="#090c12" stroke="#00e5ff" stroke-width="2"/>
+                <rect x="134" y="88" width="35" height="22" rx="4" fill="#090c12" stroke="#00e5ff" stroke-width="2"/>
+                <line x1="126" y1="95" x2="134" y2="95" stroke="#f5b841" stroke-width="2.5"/>
+                <line x1="78" y1="94" x2="91" y2="94" stroke="#f5b841" stroke-width="2"/>
+                <line x1="169" y1="94" x2="182" y2="94" stroke="#f5b841" stroke-width="2"/>
+                <line x1="97" y1="91" x2="105" y2="106" stroke="#ffffff" stroke-width="2" opacity="0.45"/>
+                <line x1="140" y1="91" x2="148" y2="106" stroke="#ffffff" stroke-width="2" opacity="0.45"/>
+              </g>
+            </svg>
+
+            <!-- Live Equalizer Bars -->
+            <div class="eq-bars" id="mentorEq" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="mentor-console">
+            <div class="mentor-line-label">
+              <span id="mentorPersonaLabel">KANGLISH ROAST MODE</span>
+              <span class="badge-mini" id="mentorMoodBadge">READY</span>
+            </div>
+            <p class="mentor-quote" id="mentorQuote">
+              "Ready aa guru? Pick a paper, hit a question, and watch me solve it live on the Whiteboard right next to it!"
+            </p>
+            <div class="mentor-actions">
+              <button type="button" class="btn btn-sm btn-primary" id="speakIntroBtn">Speak Intro</button>
+              <button type="button" class="btn btn-sm btn-danger" id="roastMeBtn">Roast Me</button>
+              <button type="button" class="btn btn-sm btn-gold" id="pepTalkBtn">Quick Pep-Talk</button>
+              <button type="button" class="btn btn-sm btn-secondary" id="micCommandBtn">Ask by Voice</button>
+            </div>
+            <div class="mic-feedback" id="micFeedback" aria-live="polite">
+              Tip: Say <em>"open rank predictor"</em>, <em>"next question"</em>, <em>"roast me"</em>, or <em>"score 620"</em>.
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- UNIFIED SIDE-BY-SIDE QUESTION PAPERS + WHITEBOARD TUTOR WORKSPACE -->
+    <section id="workspace" class="section workspace-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="hud-label">DUAL-PANE EXAM DECK</span>
+            <h2 class="section-title">Question Papers &amp; Whiteboard Tutor</h2>
+            <p class="section-desc">
+              Solve verified NEET &amp; AIPMT core questions directly beside the sticky animated Whiteboard.
+              Switch between Practice Mode and the 180-minute Exam Booklet Engine anytime.
+            </p>
+          </div>
+          <div class="workspace-toolbar">
+            <div class="segmented" role="group" aria-label="Workspace layout">
+              <button type="button" class="seg-btn active" data-layout="split">Side-by-Side</button>
+              <button type="button" class="seg-btn" data-layout="paper">Paper Only</button>
+              <button type="button" class="seg-btn" data-layout="board">Whiteboard Only</button>
+            </div>
+            <button type="button" class="btn btn-sm btn-secondary" id="openJsonModalBtn">Import JSON Paper</button>
+          </div>
+        </div>
+
+        <!-- Mobile Quick Jump Pills -->
+        <div class="mobile-jump-bar">
+          <button type="button" class="btn btn-sm btn-secondary" id="jumpToBoardMobile">Jump to Whiteboard &darr;</button>
+          <button type="button" class="btn btn-sm btn-ghost" id="jumpToPaperMobile">Back to Paper &uarr;</button>
+        </div>
+
+        <!-- Side-by-Side Grid -->
+        <div class="dual-grid layout-split" id="dualWorkspace">
+          <!-- LEFT: Question Papers & Exam Engine -->
+          <div class="pane paper-pane" id="paperPane">
+            <div class="card panel-card">
+              <!-- Paper Selector & Mode Controls -->
+              <div class="paper-controls">
+                <div class="control-group grow">
+                  <label for="paperSelect">Active Paper (20 Presets + Custom)</label>
+                  <select id="paperSelect" class="input-select"></select>
+                </div>
+                <div class="control-group">
+                  <label for="examModeSelect">Engine Mode</label>
+                  <select id="examModeSelect" class="input-select">
+                    <option value="practice">Practice Mode</option>
+                    <option value="exam">Exam Booklet (180 min)</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Quick Year Pills -->
+              <div class="year-pill-row" id="paperQuickPills" aria-label="Quick paper years"></div>
+
+              <!-- Paper Meta & Exam Timer Strip -->
+              <div class="paper-meta-strip">
+                <div class="meta-info">
+                  <strong id="activePaperTitle">NEET UG 2026 (Re-Exam Core Set)</strong>
+                  <span id="activePaperMeta">Core playable deck • Official pattern: 180 Q / 720 Marks • +4 / -1</span>
+                </div>
+                <div class="exam-timer-box" id="examTimerBox">
+                  <span class="timer-label">Timer</span>
+                  <strong id="examTimerDisplay">180:00</strong>
+                  <button type="button" class="btn btn-xs btn-ghost" id="timerToggleBtn">Start</button>
+                </div>
+                <button type="button" class="btn btn-sm btn-gold" id="downloadActivePaperPdfBtn">Paper PDF</button>
+              </div>
+
+              <!-- Subject Filter Tabs -->
+              <div class="subject-tabs" id="subjectTabs" role="tablist" aria-label="Filter by subject">
+                <button type="button" class="sub-tab active" data-subject="All">All</button>
+                <button type="button" class="sub-tab" data-subject="Physics">Physics</button>
+                <button type="button" class="sub-tab" data-subject="Chemistry">Chemistry</button>
+                <button type="button" class="sub-tab" data-subject="Botany">Botany</button>
+                <button type="button" class="sub-tab" data-subject="Zoology">Zoology</button>
+                <button type="button" class="sub-tab sub-tab-palette" id="togglePaletteBtn">Palette</button>
+              </div>
+
+              <!-- Collapsible Exam Palette -->
+              <div class="palette-panel hidden" id="palettePanel">
+                <div class="palette-legend">
+                  <span><i class="dot dot-ans"></i>Answered</span>
+                  <span><i class="dot dot-rev"></i>Marked</span>
+                  <span><i class="dot dot-ansrev"></i>Ans+Mark</span>
+                  <span><i class="dot dot-not"></i>Visited</span>
+                  <span><i class="dot dot-un"></i>Unvisited</span>
+                </div>
+                <div class="palette-grid" id="paletteGrid"></div>
+                <div class="palette-actions">
+                  <div class="live-score-mini" id="liveScoreMini">Score: 0 | Attempted: 0</div>
+                  <div class="btn-row">
+                    <button type="button" class="btn btn-xs btn-ghost" id="resetAttemptBtn">Reset Attempt</button>
+                    <button type="button" class="btn btn-xs btn-primary" id="submitExamBtn">Submit &amp; Scorecard</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Active Question Card -->
+              <div class="question-stage" id="questionStage">
+                <div class="q-header">
+                  <div class="q-badges">
+                    <span class="chip chip-cyan" id="qSubjectBadge">Physics</span>
+                    <span class="chip chip-neutral" id="qChapterBadge">Electrostatics</span>
+                    <span class="chip chip-gold" id="qDiffBadge">Moderate</span>
+                  </div>
+                  <span class="q-counter" id="qCounter">Q 1 / 20</span>
+                </div>
+
+                <h3 class="q-stem" id="qStem">Loading question...</h3>
+                <div class="q-options" id="qOptions" role="radiogroup" aria-label="Answer options"></div>
+
+                <!-- Instant Feedback (Practice Mode or Post-Submit) -->
+                <div class="q-feedback hidden" id="qFeedback" aria-live="polite">
+                  <div class="q-feedback-head">
+                    <strong id="qFeedbackVerdict">Correct!</strong>
+                    <span id="qFeedbackMarks">+4 Marks</span>
+                  </div>
+                  <p id="qFeedbackExplanation"></p>
+                  <p class="q-mentor-note" id="qMentorNote"></p>
+                </div>
+
+                <!-- Question Navigation & Whiteboard Link Actions -->
+                <div class="q-action-bar">
+                  <div class="btn-row">
+                    <button type="button" class="btn btn-sm btn-secondary" id="prevQBtn">&larr; Prev</button>
+                    <button type="button" class="btn btn-sm btn-ghost" id="markReviewBtn">Mark Review</button>
+                    <button type="button" class="btn btn-sm btn-ghost" id="clearRespBtn">Clear</button>
+                    <button type="button" class="btn btn-sm btn-primary" id="nextQBtn">Next &rarr;</button>
+                  </div>
+                  <div class="btn-row">
+                    <button type="button" class="btn btn-sm btn-cyan" id="sendToBoardBtn">Send to Whiteboard</button>
+                    <button type="button" class="btn btn-sm btn-gold" id="solveSpeakBtn">Solve &amp; Speak</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Scorecard Banner (after Submit) -->
+              <div class="scorecard hidden" id="scorecardPanel">
+                <div class="scorecard-head">
+                  <div>
+                    <span class="hud-label">EXAM BOOKLET REPORT</span>
+                    <h3 id="scHeading">Final Scorecard</h3>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-secondary" id="closeScorecardBtn">Continue Review</button>
+                </div>
+                <div class="sc-grid" id="scorecardStats"></div>
+                <div class="sc-footer">
+                  <button type="button" class="btn btn-sm btn-primary" id="sendScoreToPredictorBtn">Predict Rank from This Accuracy</button>
+                  <button type="button" class="btn btn-sm btn-gold" id="speakScorecardBtn">Read Verdict Aloud</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Sticky Animated HiDPI Whiteboard Tutor -->
+          <aside class="pane board-pane" id="boardPane" aria-label="Animated Whiteboard Tutor">
+            <div class="card board-card sticky-board">
+              <div class="board-head">
+                <div>
+                  <span class="hud-label">LIVE SOLUTION BOARD</span>
+                  <h3 id="boardTitle">Whiteboard Tutor</h3>
+                </div>
+                <div class="board-theme-row">
+                  <button type="button" class="chip-btn active" data-board-theme="chalk">Chalk</button>
+                  <button type="button" class="chip-btn" data-board-theme="blueprint">HUD</button>
+                  <button type="button" class="chip-btn" data-board-theme="light">White</button>
+                </div>
+              </div>
+
+              <div class="board-canvas-wrap">
+                <canvas id="whiteboardCanvas" width="640" height="460" aria-label="Interactive solution whiteboard canvas"></canvas>
+                <div class="board-step-indicator" id="boardStepIndicator">Step 0 / 0</div>
+              </div>
+
+              <div class="board-controls">
+                <div class="btn-row wrap">
+                  <button type="button" class="btn btn-sm btn-primary" id="wbAnimateBtn">Solve &amp; Animate</button>
+                  <button type="button" class="btn btn-sm btn-secondary" id="wbPrevStepBtn">&lsaquo; Step</button>
+                  <button type="button" class="btn btn-sm btn-secondary" id="wbNextStepBtn">Step &rsaquo;</button>
+                  <button type="button" class="btn btn-sm btn-gold" id="wbSpeakBtn">Speak</button>
+                </div>
+                <div class="btn-row wrap">
+                  <button type="button" class="btn btn-xs btn-ghost" id="wbDrawToggleBtn">Freehand Pen: Off</button>
+                  <input type="color" id="wbPenColor" class="color-picker" value="#00e5ff" title="Pen color" aria-label="Pen color">
+                  <button type="button" class="btn btn-xs btn-ghost" id="wbClearScribbleBtn">Clear Ink</button>
+                  <button type="button" class="btn btn-xs btn-ghost" id="wbDownloadPngBtn">Save PNG</button>
+                </div>
+              </div>
+
+              <div class="board-step-list" id="boardStepList" aria-live="polite">
+                Click <strong>Send to Whiteboard</strong> or select an option on the left to animate the full NCERT derivation here.
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-YEAR VIRTUAL NEET RANK PREDICTOR + 21 AIIMS MCC CUTOFF GUIDE -->
+    <section id="predictor" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="hud-label">2022–2026 CALIBRATED ENGINE</span>
+            <h2 class="section-title">Virtual NEET Rank Predictor &amp; 21 AIIMS Guide</h2>
+            <p class="section-desc">
+              Estimate your All India Rank and AIIMS admission zone using verified 2023–2026 NTA score-to-rank benchmarks
+              and MCC Round-1 vs Round-3 closing ranks across all 21 AIIMS institutes.
+            </p>
+          </div>
+          <button type="button" class="btn btn-sm btn-gold" id="downloadAiimsPdfBtn">Download 21 AIIMS PDF</button>
+        </div>
+
+        <div class="predictor-grid">
+          <!-- Left: Controls -->
+          <div class="card panel-card">
+            <div class="control-group">
+              <div class="label-between">
+                <label for="predScoreInput">Expected NEET Score (out of 720)</label>
+                <span class="score-pill" id="predScoreBadge">625 / 720</span>
+              </div>
+              <input type="range" id="predScoreSlider" min="0" max="720" value="625" class="range-slider">
+              <input type="number" id="predScoreInput" min="0" max="720" value="625" class="input-number">
+            </div>
+
+            <div class="form-row-2">
+              <div class="control-group">
+                <label for="predCategory">Category</label>
+                <select id="predCategory" class="input-select">
+                  <option value="UR">General / UR</option>
+                  <option value="EWS">EWS</option>
+                  <option value="OBC">OBC-NCL</option>
+                  <option value="SC">SC</option>
+                  <option value="ST">ST</option>
+                  <option value="PwBD">UR / EWS - PwBD</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="predModel">Calibration Year</label>
+                <select id="predModel" class="input-select">
+                  <option value="blend">5-Year Weighted Blend (2022–2026)</option>
+                  <option value="2026">2026 Re-Exam Curve (Topper 715)</option>
+                  <option value="2025">2025 Tough Paper Curve (Topper 686)</option>
+                  <option value="2024">2024 High-Score Curve (Topper 720)</option>
+                  <option value="2023">2023 Benchmark Curve (Topper 720)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="btn-row wrap mt-sm">
+              <button type="button" class="btn btn-primary" id="runPredictBtn">Predict &amp; Roast</button>
+              <button type="button" class="btn btn-gold" id="speakPredictBtn">Speak Verdict</button>
+            </div>
+
+            <div class="data-note mt-sm">
+              <strong>Data Basis:</strong> Built from published NTA score distributions for 2026 (19.99 lakh appeared in re-exam; topper 715; ≥650: 1,492; ≥600: 10,160; ≥500: 90,780),
+              2025 (topper 686; UR cutoff 144), 2024 (23.33 lakh appeared), and 2023 (20.38 lakh appeared). Ranks are projections; tie-breaks follow NTA Biology &rarr; Chemistry &rarr; Physics rules.
+            </div>
+          </div>
+
+          <!-- Right: Live Prediction Output + SVG Curve Chart -->
+          <div class="card panel-card">
+            <div class="pred-kpi-grid">
+              <div class="kpi-tile">
+                <span>Estimated AIR</span>
+                <strong id="predAirRange">—</strong>
+              </div>
+              <div class="kpi-tile">
+                <span>Percentile Est.</span>
+                <strong id="predPercentile">—</strong>
+              </div>
+              <div class="kpi-tile">
+                <span>Qualification Status</span>
+                <strong id="predQualStatus">—</strong>
+              </div>
+            </div>
+
+            <div class="pred-verdict-box" id="predVerdictBox">
+              <strong id="predZoneTitle">AIIMS Contender Zone</strong>
+              <p id="predVerdictText"></p>
+            </div>
+
+            <div class="chart-wrap">
+              <div class="chart-head">
+                <span>Score vs Estimated AIR (2023–2026 Curves, Log Scale)</span>
+                <div class="legend-inline">
+                  <span><i class="swatch s-2026"></i>2026</span>
+                  <span><i class="swatch s-2025"></i>2025</span>
+                  <span><i class="swatch s-2024"></i>2024</span>
+                  <span><i class="swatch s-you"></i>You</span>
+                </div>
+              </div>
+              <svg id="rankChartSvg" viewBox="0 0 600 220" width="100%" height="220" role="img" aria-label="NEET score versus rank trend chart"></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- 21 AIIMS MCC Closing Ranks Comparison Table -->
+        <div class="card panel-card mt-md">
+          <div class="table-head-bar">
+            <div>
+              <span class="hud-label">MCC ALLOTMENT REFERENCE • OPEN SEAT QUOTA</span>
+              <h3>All 21 AIIMS MBBS Closing Ranks (2025 vs 2026)</h3>
+            </div>
+            <div class="table-controls">
+              <input type="search" id="aiimsSearchInput" class="input-search" placeholder="Search AIIMS (e.g. Delhi, Jodhpur, Madurai)...">
+              <select id="aiimsBandFilter" class="input-select">
+                <option value="all">All 21 AIIMS</option>
+                <option value="t1">Tier 1 (AIR &le; 1,000)</option>
+                <option value="t2">Tier 2 (1,001–2,000)</option>
+                <option value="t3">Tier 3 (2,001–3,000)</option>
+                <option value="t4">Tier 4 (3,001+)</option>
+              </select>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table" id="aiimsTable">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>AIIMS Institute</th>
+                  <th>2025 R1</th>
+                  <th>2026 R1</th>
+                  <th>YoY Shift</th>
+                  <th>2026 R3</th>
+                  <th>Your Status</th>
+                </tr>
+              </thead>
+              <tbody id="aiimsTableBody"></tbody>
+            </table>
+          </div>
+          <p class="table-footnote">
+            Open Seat Quota closing ranks verified from MCC 2025 &amp; 2026 Round-1/Round-3 allotments. 2026 AIQ Government MBBS Open Round-1 closed at AIR 22,342.
+            Reserved category AIIMS admission checks in the predictor apply approximate historical ratios—always verify final seat matrices on MCC.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2010–2026 CUTOFF & QUESTION PAPER PDF ARCHIVE -->
+    <section id="pdfs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="hud-label">OFFLINE PURE-JS PDF 1.4 ENGINE</span>
+            <h2 class="section-title">NEET &amp; AIPMT Cutoff PDFs (2010–2026)</h2>
+            <p class="section-desc">
+              Every year card generates a valid offline PDF 1.4 summary right in your browser (zero server needed)
+              and connects straight to the matching Question Paper inside the Side-by-Side workspace.
+            </p>
+          </div>
+          <div class="pdf-toolbar">
+            <div class="segmented" role="group" aria-label="Filter archive era">
+              <button type="button" class="seg-btn active" data-era="all">All (17)</button>
+              <button type="button" class="seg-btn" data-era="modern">2020–2026</button>
+              <button type="button" class="seg-btn" data-era="early">2016–2019</button>
+              <button type="button" class="seg-btn" data-era="aipmt">2010–2015</button>
+            </div>
+            <button type="button" class="btn btn-primary" id="downloadMasterPdfBtn">Download Master 2010–2026 PDF</button>
+          </div>
+        </div>
+
+        <div class="pdf-grid" id="pdfGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Main Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Get AIIMS</strong>
+        <p>Clean, uncluttered NEET UG practice platform with side-by-side Whiteboard Tutor, trained Iron Man mentor, 5-year Rank Predictor, and offline 2010–2026 PDF archive.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#overview">Overview</a>
+        <a href="#workspace">Question Papers</a>
+        <a href="#workspace">Whiteboard Tutor</a>
+        <a href="#predictor">Rank Predictor</a>
+        <a href="#pdfs">Cutoff PDFs</a>
+      </div>
+      <div class="footer-credit">
+        <span>Designed &amp; Built by</span>
+        <a href="https://know-me-as-preethamhb.netlify.app" target="_blank" rel="noopener noreferrer" class="creator-link">Preetham HB</a>
+        <a href="https://know-me-as-preethamhb.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">Visit Developer's Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Voice Studio Drawer -->
+  <div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
+  <aside class="voice-drawer hidden" id="voiceDrawer" role="dialog" aria-modal="true" aria-labelledby="voiceDrawerTitle">
+    <div class="drawer-head">
+      <div>
+        <span class="hud-label">WEB SPEECH API + HUD SFX</span>
+        <h3 id="voiceDrawerTitle">Voice Studio</h3>
+      </div>
+      <button type="button" class="icon-close" id="closeVoiceDrawerBtn" aria-label="Close Voice Studio">&times;</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="control-group">
+        <label for="voiceSelect">Narrator Voice</label>
+        <select id="voiceSelect" class="input-select"></select>
+      </div>
+
+      <div class="control-group">
+        <div class="label-between">
+          <label for="voiceRate">Speech Rate</label>
+          <span id="voiceRateVal">1.02x</span>
+        </div>
+        <input type="range" id="voiceRate" min="0.7" max="1.6" step="0.02" value="1.02" class="range-slider">
+      </div>
+
+      <div class="control-group">
+        <div class="label-between">
+          <label for="voicePitch">Pitch</label>
+          <span id="voicePitchVal">0.95</span>
+        </div>
+        <input type="range" id="voicePitch" min="0.7" max="1.4" step="0.01" value="0.95" class="range-slider">
+      </div>
+
+      <label class="toggle-row">
+        <input type="checkbox" id="autoSpeakToggle" checked>
+        <span>Auto-speak Iron Man verdicts &amp; answers</span>
+      </label>
+
+      <label class="toggle-row">
+        <input type="checkbox" id="sfxToggle" checked>
+        <span>Enable synthesized Stark HUD sound effects</span>
+      </label>
+
+      <div class="btn-row wrap mt-sm">
+        <button type="button" class="btn btn-primary" id="testVoiceBtn">Test Voice</button>
+        <button type="button" class="btn btn-danger" id="stopVoiceBtn">Stop Speaking</button>
+      </div>
+
+      <hr class="drawer-divider">
+
+      <div class="drawer-mic-card">
+        <h4>Voice Commands</h4>
+        <p>Tap below and speak a command using your microphone:</p>
+        <button type="button" class="btn btn-gold w-full" id="drawerMicBtn">Start Listening</button>
+        <div class="cmd-chips">
+          <span>"roast me"</span>
+          <span>"next question"</span>
+          <span>"solve whiteboard"</span>
+          <span>"open rank predictor"</span>
+          <span>"score 640"</span>
+          <span>"download 2026 pdf"</span>
+        </div>
+        <p class="small-muted" id="drawerVoiceNotice"></p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Custom JSON Question Paper Importer Modal -->
+  <div class="modal-backdrop hidden" id="jsonModalBackdrop">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="jsonModalTitle">
+      <div class="drawer-head">
+        <div>
+          <span class="hud-label">CUSTOM PAPER LOADER</span>
+          <h3 id="jsonModalTitle">Import JSON Question Paper</h3>
+        </div>
+        <button type="button" class="icon-close" id="closeJsonModalBtn" aria-label="Close JSON Importer">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="small-muted">
+          Paste a JSON array of questions (or upload a <code>.json</code> file) to add your own 180-Q or chapter-test paper directly into Get AIIMS. Stored locally in your browser.
+        </p>
+        <div class="control-group">
+          <label for="customPaperTitle">Paper Title</label>
+          <input type="text" id="customPaperTitle" class="input-text" placeholder="e.g., My 180-Q Full Syllabus Mock #1">
+        </div>
+        <div class="control-group">
+          <label for="jsonFileInput">Upload .json File (Optional)</label>
+          <input type="file" id="jsonFileInput" accept=".json,application/json" class="input-file">
+        </div>
+        <div class="control-group">
+          <label for="jsonTextarea">JSON Payload</label>
+          <textarea id="jsonTextarea" class="input-textarea" rows="8" placeholder='[{"subject":"Physics","chapter":"Optics","diff":"Easy","stem":"...","options":["A","B","C","D"],"answer":0,"steps":["Step 1..."],"explain":"..."}]'></textarea>
+        </div>
+        <div class="import-msg" id="jsonImportMsg" aria-live="polite"></div>
+        <div class="btn-row wrap mt-sm">
+          <button type="button" class="btn btn-primary" id="importJsonBtn">Validate &amp; Import</button>
+          <button type="button" class="btn btn-secondary" id="downloadJsonTemplateBtn">Download Sample JSON</button>
+          <button type="button" class="btn btn-ghost" id="clearCustomPapersBtn">Clear Saved Imports</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
